@@ -1,0 +1,16 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: account-service
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: accounts_db
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
